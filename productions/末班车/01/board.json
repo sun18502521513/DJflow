@@ -1,0 +1,11 @@
+{
+  "title": "末班车 · 第一集",
+  "style": "雨夜写实悬疑。阿宁穿米色短外套，司机穿藏青制服。站台在画面左侧，旧公交从右侧驶入；车内暖黄灯与站台冷光对照。",
+  "shots": [
+    {"framing":"全景","visual":"雨落在空站台，阿宁抬腕看表，街角亮起两盏车灯。","speaker":"旁白","line":"末班车已经晚了十分钟。","duration":4,"prompt":"车灯位于远景右侧，前景站台顶棚滴水。","voice":"alloy"},
+    {"framing":"近景","visual":"阿宁从左侧靠近紧闭的车门，仰头看向驾驶位。","speaker":"阿宁","line":"师傅，这班还到南桥吗？","duration":3,"voice":"nova"},
+    {"framing":"中近景","visual":"司机坐在暖黄灯下，隔着挡风玻璃指向左侧站牌。","speaker":"司机","line":"今天不去南桥。有人托我来接你。","duration":5,"voice":"onyx"},
+    {"framing":"特写","visual":"阿宁儿时住址出现在站牌上，阿宁退后，雾蒙蒙的车窗上浮出小手写的字。","speaker":"旁白","line":"一只小手从里面写下两个字：姐姐。","duration":5,"voice":"alloy"},
+    {"framing":"面部特写","visual":"阿宁停住脚，望着起雾的车窗，眼睛映着车内的暖灯。","speaker":"阿宁","line":"小满？","duration":2,"voice":"nova"}
+  ]
+}

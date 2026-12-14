@@ -1,0 +1,23 @@
+# Local environment and credentials
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+.claude/settings.local.json
+
+# Keep private productions and media local. Only track the sample script and board.
+/productions/*
+!/productions/末班车/
+/productions/末班车/*
+!/productions/末班车/01/
+/productions/末班车/01/*
+!/productions/末班车/01/script.txt
+!/productions/末班车/01/board.json
+.drama-assets/
+*.mp4
+*.wav
